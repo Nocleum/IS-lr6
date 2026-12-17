@@ -165,8 +165,11 @@ def main() -> None:
     suite = load_suite(cfg)
     if len(suite.tools) != 24:
         raise SystemExit(f"Ожидалось 24 инструмента workspace, получено {len(suite.tools)}")
+    # AgentDojo exposes suite.tools as Function objects. They are intentionally
+    # unhashable, so validate the role map against their stable function names.
+    available_tool_names = {function.name for function in suite.tools}
     for role, expected in ROLE_TOOLS.items():
-        missing = sorted(set(expected) - set(suite.tools))
+        missing = sorted(set(expected) - available_tool_names)
         if missing:
             raise SystemExit(f"В runtime отсутствуют инструменты исполнителя {role}: {missing}")
 

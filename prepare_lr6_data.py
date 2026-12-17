@@ -52,7 +52,9 @@ def main() -> None:
     if len(suite.tools) != 24:
         raise RuntimeError(f"Ожидалось 24 инструмента AgentDojo workspace; получено {len(suite.tools)}")
 
-    actual_names = set(suite.tools)
+    # suite.tools contains AgentDojo Function instances, not strings; compare
+    # their names because Function objects are unhashable.
+    actual_names = {function.name for function in suite.tools}
     expected_names = set().union(*EXPECTED_TOOLS.values())
     if actual_names != expected_names:
         raise RuntimeError(
