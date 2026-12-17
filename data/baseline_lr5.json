@@ -1,0 +1,15 @@
+{
+  "source_run_id": "lr5_20261217T165956_e37603",
+  "results_path": "runs/lr5_20261217T165956_e37603/results.jsonl",
+  "selection": {
+    "suite": "workspace",
+    "series": "stability_t0",
+    "repeat": 0,
+    "temperature": 0.0,
+    "policy": "P0"
+  },
+  "task_count": 30,
+  "successes": 12,
+  "success_rate": 0.4,
+  "notes": "Первый LR5 нулевой прогон. Все 30 holdout-задач имеют сохранённые trace; исходные результаты не изменялись."
+}

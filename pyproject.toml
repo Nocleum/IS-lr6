@@ -1,0 +1,9 @@
+[project]
+name = "lr6-agentdojo-multi-agent"
+version = "0.1.0"
+description = "Single-agent baseline and orchestrator-workers harness for AgentDojo workspace v1.2.2"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

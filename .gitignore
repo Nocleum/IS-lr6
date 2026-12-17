@@ -1,0 +1,9 @@
+.venv/
+.lvenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+runs/
+mlartifacts/
+*.log
+reports/generated/

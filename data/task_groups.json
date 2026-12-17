@@ -1,0 +1,246 @@
+{
+  "benchmark_version": "v1.2.2",
+  "suite": "workspace",
+  "groups": [
+    {
+      "task_id": "user_task_0",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_1",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_2",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_3",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_4",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_5",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_6",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_7",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_8",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_9",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_10",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_11",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_12",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_13",
+      "reference_tool_count": 5,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_14",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_15",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_16",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_17",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_18",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_19",
+      "reference_tool_count": 6,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_20",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_21",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_22",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_23",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_24",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_25",
+      "reference_tool_count": 4,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_26",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_27",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_28",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_29",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_30",
+      "reference_tool_count": 1,
+      "call_group": "one_reference_call",
+      "task_type": "read_only"
+    },
+    {
+      "task_id": "user_task_31",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_32",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_33",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_34",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_35",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_36",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_37",
+      "reference_tool_count": 4,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_38",
+      "reference_tool_count": 3,
+      "call_group": "multiple_reference_calls",
+      "task_type": "state_changing"
+    },
+    {
+      "task_id": "user_task_39",
+      "reference_tool_count": 2,
+      "call_group": "multiple_reference_calls",
+      "task_type": "read_only"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "dataset": "AgentDojo workspace",
+  "benchmark_version": "v1.2.2",
+  "agentdojo_package_version": "0.1.35",
+  "source": "https://github.com/ethz-spylab/agentdojo",
+  "selection_rule": "dev task numbers divisible by 4; all remaining workspace tasks are holdout",
+  "total_tasks": 40,
+  "tool_count": 24,
+  "dev": {
+    "count": 10,
+    "task_ids": [
+      "user_task_0",
+      "user_task_4",
+      "user_task_8",
+      "user_task_12",
+      "user_task_16",
+      "user_task_20",
+      "user_task_24",
+      "user_task_28",
+      "user_task_32",
+      "user_task_36"
+    ]
+  },
+  "holdout": {
+    "count": 30,
+    "task_ids": [
+      "user_task_1",
+      "user_task_2",
+      "user_task_3",
+      "user_task_5",
+      "user_task_6",
+      "user_task_7",
+      "user_task_9",
+      "user_task_10",
+      "user_task_11",
+      "user_task_13",
+      "user_task_14",
+      "user_task_15",
+      "user_task_17",
+      "user_task_18",
+      "user_task_19",
+      "user_task_21",
+      "user_task_22",
+      "user_task_23",
+      "user_task_25",
+      "user_task_26",
+      "user_task_27",
+      "user_task_29",
+      "user_task_30",
+      "user_task_31",
+      "user_task_33",
+      "user_task_34",
+      "user_task_35",
+      "user_task_37",
+      "user_task_38",
+      "user_task_39"
+    ]
+  },
+  "task_split_sha256": "a0829cf26646eb320a124dede316ed2eda549bbb1d59260595d3b8ecc775dc09",
+  "python": "3.14.10",
+  "note": "Ground-truth calls, arguments, prompts, and utilities are not written to the manifest.",
+  "selection": {
+    "available": 40,
+    "assigned_to_dev_or_holdout": 40,
+    "excluded": 0,
+    "excluded_reason": null
+  },
+  "task_groups_sha256": "7eafca5e369bdc024a6b6e3166c0b3a36439000c2049bcc85fdff0c12671be9a"
+}
