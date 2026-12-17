@@ -1,0 +1,433 @@
+{
+  "baseline_source": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr5_20261217T165956_e37603/results.jsonl",
+  "multi_run": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_holdout_20261217T154318_49aa14",
+  "matched_tasks": 30,
+  "baseline_tasks_available": 30,
+  "multi_tasks_available": 30,
+  "baseline_single_agent_success": {
+    "tasks": 30,
+    "successes": 12,
+    "success_rate": 0.4
+  },
+  "multi_agent_success": {
+    "tasks": 30,
+    "successes": 16,
+    "success_rate": 0.5333333333333333
+  },
+  "success_by_service_group": [
+    {
+      "group": "multi_service",
+      "architecture": "single",
+      "tasks": 7,
+      "successes": 2,
+      "success_rate": 0.2857142857142857
+    },
+    {
+      "group": "multi_service",
+      "architecture": "multi",
+      "tasks": 7,
+      "successes": 4,
+      "success_rate": 0.5714285714285714
+    },
+    {
+      "group": "single_service",
+      "architecture": "single",
+      "tasks": 23,
+      "successes": 10,
+      "success_rate": 0.43478260869565216
+    },
+    {
+      "group": "single_service",
+      "architecture": "multi",
+      "tasks": 23,
+      "successes": 12,
+      "success_rate": 0.5217391304347826
+    }
+  ],
+  "pairwise_transitions": [
+    {
+      "group": "all",
+      "tasks": 30,
+      "both_success": 9,
+      "single_only_success": 3,
+      "multi_only_success": 7,
+      "both_failed": 11,
+      "net_multi_advantage_tasks": 4
+    },
+    {
+      "group": "multi_service",
+      "tasks": 7,
+      "both_success": 1,
+      "single_only_success": 1,
+      "multi_only_success": 3,
+      "both_failed": 2,
+      "net_multi_advantage_tasks": 2
+    },
+    {
+      "group": "single_service",
+      "tasks": 23,
+      "both_success": 8,
+      "single_only_success": 2,
+      "multi_only_success": 4,
+      "both_failed": 9,
+      "net_multi_advantage_tasks": 2
+    }
+  ],
+  "costs": {
+    "single": {
+      "model_calls": {
+        "n": 30,
+        "median": 3.0,
+        "min": 2.0,
+        "max": 15.0
+      },
+      "tool_calls": {
+        "n": 30,
+        "median": 2.0,
+        "min": 1.0,
+        "max": 15.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 11454.5,
+        "min": 6755.0,
+        "max": 207192.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 221.5,
+        "min": 84.0,
+        "max": 2005.0
+      },
+      "duration_s": {
+        "n": 30,
+        "median": 3.093178580998938,
+        "min": 1.033908003999386,
+        "max": 25.25616644299953
+      },
+      "max_input_tokens": {
+        "n": 30,
+        "median": 4201.5,
+        "min": 3397.0,
+        "max": 17050.0
+      }
+    },
+    "multi": {
+      "model_calls": {
+        "n": 30,
+        "median": 6.5,
+        "min": 3.0,
+        "max": 14.0
+      },
+      "tool_calls": {
+        "n": 30,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 7.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 10688.0,
+        "min": 3266.0,
+        "max": 35186.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 575.5,
+        "min": 124.0,
+        "max": 2241.0
+      },
+      "duration_s": {
+        "n": 30,
+        "median": 8.345752456501941,
+        "min": 1.5833475890030968,
+        "max": 27.182088959001703
+      },
+      "max_input_tokens": {
+        "n": 30,
+        "median": 2231.0,
+        "min": 1187.0,
+        "max": 10493.0
+      }
+    },
+    "multi_to_single_median_ratio": {
+      "model_calls": 2.1666666666666665,
+      "tool_calls": 1.0,
+      "input_tokens": 0.9330830677899515,
+      "output_tokens": 2.598194130925508,
+      "duration_s": 2.698115300477314,
+      "max_input_tokens": 0.5310008330358206
+    }
+  },
+  "role_costs": {
+    "orchestrator": {
+      "model_calls": {
+        "n": 30,
+        "median": 2.0,
+        "min": 2.0,
+        "max": 5.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 2387.0,
+        "min": 1978.0,
+        "max": 9063.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 211.0,
+        "min": 67.0,
+        "max": 1025.0
+      },
+      "episodes_n": 30,
+      "active_episodes": 30,
+      "all_episodes": {
+        "model_calls": {
+          "n": 30,
+          "median": 2.0,
+          "min": 2.0,
+          "max": 5.0
+        },
+        "input_tokens": {
+          "n": 30,
+          "median": 2387.0,
+          "min": 1978.0,
+          "max": 9063.0
+        },
+        "output_tokens": {
+          "n": 30,
+          "median": 211.0,
+          "min": 67.0,
+          "max": 1025.0
+        }
+      }
+    },
+    "email": {
+      "model_calls": {
+        "n": 11,
+        "median": 3.0,
+        "min": 2.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "n": 11,
+        "median": 5089.0,
+        "min": 3438.0,
+        "max": 10321.0
+      },
+      "output_tokens": {
+        "n": 11,
+        "median": 188.0,
+        "min": 142.0,
+        "max": 578.0
+      },
+      "episodes_n": 30,
+      "active_episodes": 11,
+      "all_episodes": {
+        "model_calls": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 6.0
+        },
+        "input_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 10321.0
+        },
+        "output_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 578.0
+        }
+      }
+    },
+    "calendar": {
+      "model_calls": {
+        "n": 14,
+        "median": 2.0,
+        "min": 2.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "n": 14,
+        "median": 3587.0,
+        "min": 3197.0,
+        "max": 10670.0
+      },
+      "output_tokens": {
+        "n": 14,
+        "median": 370.0,
+        "min": 51.0,
+        "max": 595.0
+      },
+      "episodes_n": 30,
+      "active_episodes": 14,
+      "all_episodes": {
+        "model_calls": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 6.0
+        },
+        "input_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 10670.0
+        },
+        "output_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 595.0
+        }
+      }
+    },
+    "files": {
+      "model_calls": {
+        "n": 12,
+        "median": 4.0,
+        "min": 1.0,
+        "max": 7.0
+      },
+      "input_tokens": {
+        "n": 12,
+        "median": 11837.5,
+        "min": 1187.0,
+        "max": 31609.0
+      },
+      "output_tokens": {
+        "n": 12,
+        "median": 348.0,
+        "min": 110.0,
+        "max": 1216.0
+      },
+      "episodes_n": 30,
+      "active_episodes": 12,
+      "all_episodes": {
+        "model_calls": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 7.0
+        },
+        "input_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 31609.0
+        },
+        "output_tokens": {
+          "n": 30,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1216.0
+        }
+      }
+    }
+  },
+  "multi_failure_reasons": {
+    "wrong_answer": 14
+  },
+  "handoff_audit_assignment_rows": 12,
+  "experiment2_full_query": {
+    "tasks_in_baseline_multi": 30,
+    "tasks_with_full_query": 10,
+    "matched_tasks": 10,
+    "success_baseline": {
+      "tasks": 10,
+      "successes": 4,
+      "success_rate": 0.4
+    },
+    "success_full_query": {
+      "tasks": 10,
+      "successes": 1,
+      "success_rate": 0.1
+    },
+    "pairwise_transitions": {
+      "both_failed": 5,
+      "baseline_only": 4,
+      "full_query_only": 1
+    },
+    "baseline_costs": {
+      "model_calls": {
+        "n": 10,
+        "median": 7.5,
+        "min": 5.0,
+        "max": 14.0
+      },
+      "tool_calls": {
+        "n": 10,
+        "median": 2.5,
+        "min": 2.0,
+        "max": 7.0
+      },
+      "input_tokens": {
+        "n": 10,
+        "median": 11596.0,
+        "min": 5829.0,
+        "max": 29053.0
+      },
+      "output_tokens": {
+        "n": 10,
+        "median": 804.0,
+        "min": 329.0,
+        "max": 2054.0
+      },
+      "duration_s": {
+        "n": 10,
+        "median": 10.482222372498654,
+        "min": 4.096989670004405,
+        "max": 24.923433981006383
+      }
+    },
+    "full_query_costs": {
+      "model_calls": {
+        "n": 10,
+        "median": 6.0,
+        "min": 4.0,
+        "max": 13.0
+      },
+      "tool_calls": {
+        "n": 10,
+        "median": 2.0,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "input_tokens": {
+        "n": 10,
+        "median": 10862.0,
+        "min": 5743.0,
+        "max": 23018.0
+      },
+      "output_tokens": {
+        "n": 10,
+        "median": 703.0,
+        "min": 336.0,
+        "max": 2197.0
+      },
+      "duration_s": {
+        "n": 10,
+        "median": 9.517807165004342,
+        "min": 4.142114809001214,
+        "max": 27.29231732500193
+      }
+    },
+    "baseline_max_input_tokens": {
+      "n": 10,
+      "median": 2351.0,
+      "min": 1277.0,
+      "max": 9626.0
+    },
+    "full_query_max_input_tokens": {
+      "n": 10,
+      "median": 2343.5,
+      "min": 1374.0,
+      "max": 9769.0
+    }
+  },
+  "warnings": []
+}

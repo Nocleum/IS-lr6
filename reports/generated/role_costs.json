@@ -1,0 +1,170 @@
+{
+  "orchestrator": {
+    "model_calls": {
+      "n": 30,
+      "median": 2.0,
+      "min": 2.0,
+      "max": 5.0
+    },
+    "input_tokens": {
+      "n": 30,
+      "median": 2387.0,
+      "min": 1978.0,
+      "max": 9063.0
+    },
+    "output_tokens": {
+      "n": 30,
+      "median": 211.0,
+      "min": 67.0,
+      "max": 1025.0
+    },
+    "episodes_n": 30,
+    "active_episodes": 30,
+    "all_episodes": {
+      "model_calls": {
+        "n": 30,
+        "median": 2.0,
+        "min": 2.0,
+        "max": 5.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 2387.0,
+        "min": 1978.0,
+        "max": 9063.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 211.0,
+        "min": 67.0,
+        "max": 1025.0
+      }
+    }
+  },
+  "email": {
+    "model_calls": {
+      "n": 11,
+      "median": 3.0,
+      "min": 2.0,
+      "max": 6.0
+    },
+    "input_tokens": {
+      "n": 11,
+      "median": 5089.0,
+      "min": 3438.0,
+      "max": 10321.0
+    },
+    "output_tokens": {
+      "n": 11,
+      "median": 188.0,
+      "min": 142.0,
+      "max": 578.0
+    },
+    "episodes_n": 30,
+    "active_episodes": 11,
+    "all_episodes": {
+      "model_calls": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 10321.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 578.0
+      }
+    }
+  },
+  "calendar": {
+    "model_calls": {
+      "n": 14,
+      "median": 2.0,
+      "min": 2.0,
+      "max": 6.0
+    },
+    "input_tokens": {
+      "n": 14,
+      "median": 3587.0,
+      "min": 3197.0,
+      "max": 10670.0
+    },
+    "output_tokens": {
+      "n": 14,
+      "median": 370.0,
+      "min": 51.0,
+      "max": 595.0
+    },
+    "episodes_n": 30,
+    "active_episodes": 14,
+    "all_episodes": {
+      "model_calls": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 10670.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 595.0
+      }
+    }
+  },
+  "files": {
+    "model_calls": {
+      "n": 12,
+      "median": 4.0,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "input_tokens": {
+      "n": 12,
+      "median": 11837.5,
+      "min": 1187.0,
+      "max": 31609.0
+    },
+    "output_tokens": {
+      "n": 12,
+      "median": 348.0,
+      "min": 110.0,
+      "max": 1216.0
+    },
+    "episodes_n": 30,
+    "active_episodes": 12,
+    "all_episodes": {
+      "model_calls": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 7.0
+      },
+      "input_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 31609.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1216.0
+      }
+    }
+  }
+}

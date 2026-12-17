@@ -6,4 +6,4 @@ __pycache__/
 runs/
 mlartifacts/
 *.log
-reports/generated/
+

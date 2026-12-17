@@ -1,0 +1,4 @@
+﻿group,tasks,both_success,single_only_success,multi_only_success,both_failed,net_multi_advantage_tasks
+all,30,9,3,7,11,4
+multi_service,7,1,1,3,2,2
+single_service,23,8,2,4,9,2
