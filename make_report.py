@@ -134,9 +134,108 @@ def load_trace(path: Path | None) -> dict[str, Any]:
 
 
 def trace_events(path: Path | None) -> list[dict[str, Any]]:
-    trace = load_trace(path)
-    events = trace.get("events", [])
-    return [event for event in events if isinstance(event, dict)]
+    """Read both the regular JSON trace and the JSONL event trace format."""
+    if path is None:
+        return []
+    try:
+        raw = path.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    try:
+        trace = json.loads(raw)
+    except json.JSONDecodeError:
+        # Some runs store one event per line rather than {"events": [...]}.
+        events = []
+        for line in raw.splitlines():
+            if not line.strip():
+                continue
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(event, dict):
+                events.append(event)
+        return events
+    if isinstance(trace, dict):
+        events = trace.get("events", [])
+        if isinstance(events, list):
+            return [event for event in events if isinstance(event, dict)]
+        # A single event object is also accepted.
+        if trace.get("type"):
+            return [trace]
+    elif isinstance(trace, list):
+        return [event for event in trace if isinstance(event, dict)]
+    return []
+
+
+def mapping_value(value: Any) -> dict[str, Any]:
+    """Normalize a dict or a JSON-encoded dict from results.jsonl."""
+    if isinstance(value, dict):
+        return value
+    if isinstance(value, str):
+        try:
+            decoded = json.loads(value)
+        except json.JSONDecodeError:
+            return {}
+        return decoded if isinstance(decoded, dict) else {}
+    return {}
+
+
+def role_cost_summary(
+    rows: list[dict[str, Any]], role: str, project_root: Path, run_dir: Path,
+) -> dict[str, Any]:
+    """Summarize role costs over active episodes; retain all-episode stats too.
+
+    Per-role result fields are authoritative when present. Missing role metrics
+    are recovered from model_call events in the episode trace.
+    """
+    active: list[dict[str, Any]] = []
+    all_episode: list[dict[str, Any]] = []
+    for row in rows:
+        calls_by_role = mapping_value(row.get("model_calls_by_role"))
+        input_by_role = mapping_value(row.get("input_tokens_by_role"))
+        output_by_role = mapping_value(row.get("output_tokens_by_role"))
+
+        role_calls = number(calls_by_role.get(role))
+        role_input = number(input_by_role.get(role))
+        role_output = number(output_by_role.get(role))
+
+        # Recover absent metrics from the trace (supports JSON and JSONL).
+        if role_calls is None or role_input is None or role_output is None:
+            trace_path = resolve_trace(row, project_root, run_dir)
+            events = trace_events(trace_path)
+            role_events = [event for event in events
+                           if event.get("type") in {"model_call", "model_call_error"}
+                           and str(event.get("role", "orchestrator")) == role]
+            if role_calls is None:
+                role_calls = float(len(role_events))
+            if role_input is None:
+                role_input = sum(number(event.get("input_tokens", event.get("estimated_input_tokens"))) or 0
+                                 for event in role_events)
+            if role_output is None:
+                role_output = sum(number(event.get("output_tokens")) or 0 for event in role_events)
+
+        role_calls = role_calls or 0.0
+        role_input = role_input or 0.0
+        role_output = role_output or 0.0
+        values = {"model_calls": role_calls, "input_tokens": role_input,
+                  "output_tokens": role_output}
+        all_episode.append(values)
+        # A role is active if it actually made at least one model call.
+        if role_calls > 0:
+            active.append(values)
+
+    summary = {
+        metric: median_range([{"v": item[metric]} for item in active], "v")
+        for metric in ("model_calls", "input_tokens", "output_tokens")
+    }
+    summary["episodes_n"] = len(rows)
+    summary["active_episodes"] = len(active)
+    summary["all_episodes"] = {
+        metric: median_range([{"v": item[metric]} for item in all_episode], "v")
+        for metric in ("model_calls", "input_tokens", "output_tokens")
+    }
+    return summary
 
 
 def pairwise_table(single: dict[str, dict[str, Any]], multi: dict[str, dict[str, Any]], groups: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
@@ -451,13 +550,10 @@ def build_report(
     costs = build_costs(single_matched, multi_matched)
     failures = Counter(str(row.get("failure_reason") or "wrong_answer")
                        for row in multi_matched if not as_bool(row.get("success")))
-    role_costs = {}
-    for role in ("orchestrator", "email", "calendar", "files"):
-        role_costs[role] = {
-            "model_calls": median_range([{"v": (row.get("model_calls_by_role") or {}).get(role, 0)} for row in multi_matched], "v"),
-            "input_tokens": median_range([{"v": (row.get("input_tokens_by_role") or {}).get(role, 0)} for row in multi_matched], "v"),
-            "output_tokens": median_range([{"v": (row.get("output_tokens_by_role") or {}).get(role, 0)} for row in multi_matched], "v"),
-        }
+    role_costs = {
+        role: role_cost_summary(multi_matched, role, project_root, run_dir)
+        for role in ("orchestrator", "email", "calendar", "files")
+    }
 
     service_rows = []
     for row in by_group:
