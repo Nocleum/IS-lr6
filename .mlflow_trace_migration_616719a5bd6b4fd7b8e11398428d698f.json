@@ -1,0 +1,84 @@
+{
+  "imported": {
+    "616719a5bd6b4fd7b8e11398428d698f:a636ebfbf51b03e1f25b129325823dd7e803544bbe9cf13d1a3ac2fcd528a544": {
+      "trace_id": "tr-461f6734eba9100cba2aaa516fb91076",
+      "episode_id": "user_task_0__multi",
+      "task_id": "user_task_0",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_0/multi.json",
+      "imported_at": "2026-12-18T05:23:35.573687+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:a7b925d9901d7f92eade8c6bf1bfc61d2d194fb754f794cbcb88bd8e62359664": {
+      "trace_id": "tr-81b40d326226ad25f3f02b41d7872b59",
+      "episode_id": "user_task_4__multi",
+      "task_id": "user_task_4",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_4/multi.json",
+      "imported_at": "2026-12-18T05:23:35.592094+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:d9e501d8b0ec48b2ac35dd6a5f319566c49a93b509d7fe42eaddc6a98c4dd424": {
+      "trace_id": "tr-09befdefd212f4476194aa47b8c7daa8",
+      "episode_id": "user_task_8__multi",
+      "task_id": "user_task_8",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_8/multi.json",
+      "imported_at": "2026-12-18T05:23:35.603506+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:3ca6f8e61dd16caf12ed0d21e60d5170e0e8216bd9c79883feaa480e3ccb7e60": {
+      "trace_id": "tr-37137e24df708a1b847c499e76d6e74e",
+      "episode_id": "user_task_12__multi",
+      "task_id": "user_task_12",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_12/multi.json",
+      "imported_at": "2026-12-18T05:23:35.619150+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:16931154654030a534c76d112fb97ae256c2cc6b3bb1a5adcbce654ab660b102": {
+      "trace_id": "tr-67574a858168a09082effae349b8222a",
+      "episode_id": "user_task_16__multi",
+      "task_id": "user_task_16",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_16/multi.json",
+      "imported_at": "2026-12-18T05:23:35.620207+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:d29f7813eebde079ac46b9f9bcc3d7ba7a52eb75c4d9ab25f3ee9446483d261a": {
+      "trace_id": "tr-912775040f65313ecb59576c4f7d76f2",
+      "episode_id": "user_task_20__multi",
+      "task_id": "user_task_20",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_20/multi.json",
+      "imported_at": "2026-12-18T05:23:35.624165+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:6c13f4cc22a2ff057462bdd787d74feaebcaeea7d26ec1deb55f7050d98f1110": {
+      "trace_id": "tr-991b80f484c26f99f2aff304cc6143c0",
+      "episode_id": "user_task_24__multi",
+      "task_id": "user_task_24",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_24/multi.json",
+      "imported_at": "2026-12-18T05:23:35.626609+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:3d8625cd51e8f3d447f1fb8634bf6e31018d25d0737b154c52578b1189807e42": {
+      "trace_id": "tr-cacf34aaf81ed61ff9de8b4b0313c9f8",
+      "episode_id": "user_task_28__multi",
+      "task_id": "user_task_28",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_28/multi.json",
+      "imported_at": "2026-12-18T05:23:35.629080+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:129f46581c72d8422d5d433979392275b43a620c83cf69ccc94f87c5d7db3fce": {
+      "trace_id": "tr-9e1c70a0c0ac855a5e3a0fb641dae785",
+      "episode_id": "user_task_32__multi",
+      "task_id": "user_task_32",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_32/multi.json",
+      "imported_at": "2026-12-18T05:23:35.633241+00:00"
+    },
+    "616719a5bd6b4fd7b8e11398428d698f:32d91039d6e22de9f708f3797e2ff476e52b5c41951f1eb8f06d0507f8490ef4": {
+      "trace_id": "tr-9a9fe57c1c6e6534f88473f5a2f470c9",
+      "episode_id": "user_task_36__multi",
+      "task_id": "user_task_36",
+      "mode": "LR6",
+      "source_trace": "/mnt/hdd3tb/Studing/9sem/ML/IS/lr6/runs/lr6_multi_dev_20261217T134017_8fe805/traces/user_task_36/multi.json",
+      "imported_at": "2026-12-18T05:23:35.636522+00:00"
+    }
+  }
+}
